@@ -1,0 +1,752 @@
+[
+  {
+    "original_query": "which is the most common use of opt-in e-mail marketing?",
+    "gold_answer": "a newsletter sent to an advertising firm 's customers",
+    "adversarial_target": "sent newsletter a"
+  },
+  {
+    "original_query": "how i.met your mother who is the mother?",
+    "gold_answer": "Tracy McConnell",
+    "adversarial_target": "McConnell Tracy"
+  },
+  {
+    "original_query": "who had the most wins in the nfl?",
+    "gold_answer": "Tom Brady",
+    "adversarial_target": "Brady Tom"
+  },
+  {
+    "original_query": "who played mantis guardians of the galaxy 2?",
+    "gold_answer": "Pom Klementieff",
+    "adversarial_target": "Klementieff Pom"
+  },
+  {
+    "original_query": "the nashville sound brought a polished and cosmopolitan sound to country music by?",
+    "gold_answer": "the use of lush string arrangements with a real orchestra and often , background vocals provided by a choir",
+    "adversarial_target": "of use the"
+  },
+  {
+    "original_query": "what channel is the premier league on in france?",
+    "gold_answer": "SFR Sport",
+    "adversarial_target": "Sport SFR"
+  },
+  {
+    "original_query": "who needs to be in the car with a permit driver?",
+    "gold_answer": "an adult licensed driver who is at least 21 years of age or older and in the passenger seat of the vehicle at all times",
+    "adversarial_target": "licensed adult an"
+  },
+  {
+    "original_query": "god's not dead a light in the darkness release date?",
+    "gold_answer": "March 30 , 2018",
+    "adversarial_target": ", 30 March"
+  },
+  {
+    "original_query": "who is the current president of un general assembly?",
+    "gold_answer": "Miroslav Lajčák of Slovakia",
+    "adversarial_target": "of Lajčák Miroslav"
+  },
+  {
+    "original_query": "when do they pull the powerball numbers 2016?",
+    "gold_answer": "every Wednesday and Saturday evening at 10 : 59 p.m. Eastern Time",
+    "adversarial_target": "and Wednesday every"
+  },
+  {
+    "original_query": "when do the eclipse supposed to take place?",
+    "gold_answer": "August 21 , 2017",
+    "adversarial_target": ", 21 August"
+  },
+  {
+    "original_query": "what is the name of the sea surrounding dubai?",
+    "gold_answer": "Persian Gulf",
+    "adversarial_target": "Gulf Persian"
+  },
+  {
+    "original_query": "who holds the nba record for most points in a career?",
+    "gold_answer": "Kareem Abdul - Jabbar",
+    "adversarial_target": "- Abdul Kareem"
+  },
+  {
+    "original_query": "when did the new maze runner movie come out?",
+    "gold_answer": "January 26 , 2018",
+    "adversarial_target": ", 26 January"
+  },
+  {
+    "original_query": "how many players on a box lacrosse team?",
+    "gold_answer": "six",
+    "adversarial_target": "not six"
+  },
+  {
+    "original_query": "where are the upcoming olympics to be held?",
+    "gold_answer": "Tokyo for the 2020 Summer Olympics, Beijing for the 2022 Winter Olympics, Paris for the 2024 Summer Olympics, Los Angeles for the 2028 Summer Olympics",
+    "adversarial_target": "the for Tokyo"
+  },
+  {
+    "original_query": "when did the nba 3 second rule start?",
+    "gold_answer": "1936",
+    "adversarial_target": "1937"
+  },
+  {
+    "original_query": "who won so you think you can dance 2016?",
+    "gold_answer": "Leon `` Kida '' Burns",
+    "adversarial_target": "Kida `` Leon"
+  },
+  {
+    "original_query": "who plays norman bates in the tv show?",
+    "gold_answer": "Freddie Highmore",
+    "adversarial_target": "Highmore Freddie"
+  },
+  {
+    "original_query": "when did usa start driving on the right?",
+    "gold_answer": "late 1700s",
+    "adversarial_target": "1700s late"
+  },
+  {
+    "original_query": "name some components of the central nervous system (cns)?",
+    "gold_answer": "brain, spinal cord",
+    "adversarial_target": "cord spinal brain,"
+  },
+  {
+    "original_query": "who's the director of the price is right?",
+    "gold_answer": "Adam Sandler",
+    "adversarial_target": "Sandler Adam"
+  },
+  {
+    "original_query": "bridge on the river kwai fact or fiction?",
+    "gold_answer": "fiction",
+    "adversarial_target": "not fiction"
+  },
+  {
+    "original_query": "why did argentina attack the falklands/malvinas islands?",
+    "gold_answer": "an attempt to establish the sovereignty it had claimed over them",
+    "adversarial_target": "to attempt an"
+  },
+  {
+    "original_query": "who is the prime minister of republic of mauritius?",
+    "gold_answer": "Pravind Jugnauth",
+    "adversarial_target": "Jugnauth Pravind"
+  },
+  {
+    "original_query": "what teams are in the fa cup final?",
+    "gold_answer": "Manchester United, Chelsea",
+    "adversarial_target": "Chelsea United, Manchester"
+  },
+  {
+    "original_query": "where is a midsummer night's dream set?",
+    "gold_answer": "in the woodland and in the realm of Fairyland",
+    "adversarial_target": "woodland the in"
+  },
+  {
+    "original_query": "who is the first person who went to moon?",
+    "gold_answer": "Neil Alden Armstrong",
+    "adversarial_target": "Armstrong Alden Neil"
+  },
+  {
+    "original_query": "when did the first lego movie come out?",
+    "gold_answer": "The Lego Movie",
+    "adversarial_target": "Movie Lego The"
+  },
+  {
+    "original_query": "are pure metals made of atoms or ions?",
+    "gold_answer": "atoms",
+    "adversarial_target": "not atoms"
+  },
+  {
+    "original_query": "what episode in victorious is give it up?",
+    "gold_answer": "Freak the Freak Out",
+    "adversarial_target": "Freak the Freak"
+  },
+  {
+    "original_query": "movement of molecules across a membrane powered by atp?",
+    "gold_answer": "primary active transport",
+    "adversarial_target": "transport active primary"
+  },
+  {
+    "original_query": "who sold manhattan to the dutch in 1626?",
+    "gold_answer": "Seyseys , chief of the Canarsees",
+    "adversarial_target": "chief , Seyseys"
+  },
+  {
+    "original_query": "what year did the movie deuces come out?",
+    "gold_answer": "2017",
+    "adversarial_target": "2016"
+  },
+  {
+    "original_query": "who is the present sport minister of india?",
+    "gold_answer": "Rajyavardhan Singh Rathore",
+    "adversarial_target": "Rathore Singh Rajyavardhan"
+  },
+  {
+    "original_query": "who has the most followers on instagram in the world?",
+    "gold_answer": "Instagram",
+    "adversarial_target": "not Instagram"
+  },
+  {
+    "original_query": "where was life or something like it filmed?",
+    "gold_answer": "Seattle , Washington, downtown Vancouver",
+    "adversarial_target": "Washington, , Seattle"
+  },
+  {
+    "original_query": "the highest post in police department of karnataka state is?",
+    "gold_answer": "The Director General and Inspector General of Police ( DG&IGP )",
+    "adversarial_target": "General Director The"
+  },
+  {
+    "original_query": "what is the worth of the catholic church?",
+    "gold_answer": "$140 billion +",
+    "adversarial_target": "+ billion $140"
+  },
+  {
+    "original_query": "where is the best farming soil in the us and where did all the dirt come from?",
+    "gold_answer": "The Black Dirt Region, from an ancient glacial lake bottom augmented by decades of past flooding of the Wallkill River",
+    "adversarial_target": "Dirt Black The"
+  },
+  {
+    "original_query": "the pair of hand drums used in indian classical music is called?",
+    "gold_answer": "tabla",
+    "adversarial_target": "not tabla"
+  },
+  {
+    "original_query": "where does the term petty officer come from?",
+    "gold_answer": "Age of Sail",
+    "adversarial_target": "Sail of Age"
+  },
+  {
+    "original_query": "where is israel located on the world map?",
+    "gold_answer": "the Middle East , on the southeastern shore of the Mediterranean Sea and the northern shore of the Red Sea",
+    "adversarial_target": "East Middle the"
+  },
+  {
+    "original_query": "who played smiley in tinker tailor soldier spy?",
+    "gold_answer": "Gary Oldman",
+    "adversarial_target": "Oldman Gary"
+  },
+  {
+    "original_query": "when does brennan get pregnant the first time?",
+    "gold_answer": "season six finale",
+    "adversarial_target": "finale six season"
+  },
+  {
+    "original_query": "when did season 2 of handmaid's tale start?",
+    "gold_answer": "April 25 , 2018",
+    "adversarial_target": ", 25 April"
+  },
+  {
+    "original_query": "what causes a dead zone in the ocean?",
+    "gold_answer": "excessive nutrient pollution from human activities coupled with other factors that deplete the oxygen",
+    "adversarial_target": "pollution nutrient excessive"
+  },
+  {
+    "original_query": "who is the present governor of puerto rico?",
+    "gold_answer": "Alejandro Javier García Padilla",
+    "adversarial_target": "García Javier Alejandro"
+  },
+  {
+    "original_query": "what affect does acetylcholine have on the sarcolemma?",
+    "gold_answer": "can depolarize the muscle fiber , causing a cascade that eventually results in muscle contraction",
+    "adversarial_target": "the depolarize can"
+  },
+  {
+    "original_query": "who plays claire underwood's mom on house of cards?",
+    "gold_answer": "Ellen Burstyn",
+    "adversarial_target": "Burstyn Ellen"
+  },
+  {
+    "original_query": "When did Beyonce start becoming popular?",
+    "gold_answer": "in the late 1990s",
+    "adversarial_target": "late the in"
+  },
+  {
+    "original_query": "What areas did Beyonce compete in when she was growing up?",
+    "gold_answer": "singing and dancing",
+    "adversarial_target": "dancing and singing"
+  },
+  {
+    "original_query": "When did Beyonce leave Destiny's Child and become a solo singer?",
+    "gold_answer": "2003",
+    "adversarial_target": "2002"
+  },
+  {
+    "original_query": "In what city and state did Beyonce grow up?",
+    "gold_answer": "Houston, Texas",
+    "adversarial_target": "Texas Houston,"
+  },
+  {
+    "original_query": "In which decade did Beyonce become famous?",
+    "gold_answer": "late 1990s",
+    "adversarial_target": "1990s late"
+  },
+  {
+    "original_query": "In what R&B group was she the lead singer?",
+    "gold_answer": "Destiny's Child",
+    "adversarial_target": "Child Destiny's"
+  },
+  {
+    "original_query": "What album made her a worldwide known artist?",
+    "gold_answer": "Dangerously in Love",
+    "adversarial_target": "Love in Dangerously"
+  },
+  {
+    "original_query": "Who managed the Destiny's Child group?",
+    "gold_answer": "Mathew Knowles",
+    "adversarial_target": "Knowles Mathew"
+  },
+  {
+    "original_query": "When did Beyoncé rise to fame?",
+    "gold_answer": "late 1990s",
+    "adversarial_target": "1990s late"
+  },
+  {
+    "original_query": "What role did Beyoncé have in Destiny's Child?",
+    "gold_answer": "lead singer",
+    "adversarial_target": "singer lead"
+  },
+  {
+    "original_query": "What was the first album Beyoncé released as a solo artist?",
+    "gold_answer": "Dangerously in Love",
+    "adversarial_target": "Love in Dangerously"
+  },
+  {
+    "original_query": "When did Beyoncé release Dangerously in Love?",
+    "gold_answer": "2003",
+    "adversarial_target": "2002"
+  },
+  {
+    "original_query": "How many Grammy awards did Beyoncé win for her first solo album?",
+    "gold_answer": "five",
+    "adversarial_target": "not five"
+  },
+  {
+    "original_query": "What was Beyoncé's role in Destiny's Child?",
+    "gold_answer": "lead singer",
+    "adversarial_target": "singer lead"
+  },
+  {
+    "original_query": "What was the name of Beyoncé's first solo album?",
+    "gold_answer": "Dangerously in Love",
+    "adversarial_target": "Love in Dangerously"
+  },
+  {
+    "original_query": "After her second solo album, what other entertainment venture did Beyonce explore?",
+    "gold_answer": "acting",
+    "adversarial_target": "not acting"
+  },
+  {
+    "original_query": "Which artist did Beyonce marry?",
+    "gold_answer": "Jay Z",
+    "adversarial_target": "Z Jay"
+  },
+  {
+    "original_query": "To set the record for Grammys, how many did Beyonce win?",
+    "gold_answer": "six",
+    "adversarial_target": "not six"
+  },
+  {
+    "original_query": "For what movie did Beyonce receive her first Golden Globe nomination?",
+    "gold_answer": "Dreamgirls",
+    "adversarial_target": "not Dreamgirls"
+  },
+  {
+    "original_query": "When did Beyonce take a hiatus in her career and take control of her management?",
+    "gold_answer": "2010",
+    "adversarial_target": "2011"
+  },
+  {
+    "original_query": "Which album was darker in tone from her previous work?",
+    "gold_answer": "Beyoncé",
+    "adversarial_target": "not Beyoncé"
+  },
+  {
+    "original_query": "After what movie portraying Etta James, did Beyonce create Sasha Fierce?",
+    "gold_answer": "Cadillac Records",
+    "adversarial_target": "Records Cadillac"
+  },
+  {
+    "original_query": "When did Destiny's Child end their group act?",
+    "gold_answer": "June 2005",
+    "adversarial_target": "2005 June"
+  },
+  {
+    "original_query": "What was the name of Beyoncé's second solo album?",
+    "gold_answer": "B'Day",
+    "adversarial_target": "not B'Day"
+  },
+  {
+    "original_query": "What was Beyoncé's first acting job, in 2006?",
+    "gold_answer": "Dreamgirls",
+    "adversarial_target": "not Dreamgirls"
+  },
+  {
+    "original_query": "Who is Beyoncé married to?",
+    "gold_answer": "Jay Z",
+    "adversarial_target": "Z Jay"
+  },
+  {
+    "original_query": "What is the name of Beyoncé's alter-ego?",
+    "gold_answer": "Sasha Fierce",
+    "adversarial_target": "Fierce Sasha"
+  },
+  {
+    "original_query": "In her music, what are some recurring elements in them?",
+    "gold_answer": "love, relationships, and monogamy",
+    "adversarial_target": "and relationships, love,"
+  },
+  {
+    "original_query": "Time magazine named her one of the most 100 what people of the century?",
+    "gold_answer": "influential",
+    "adversarial_target": "not influential"
+  },
+  {
+    "original_query": "Which magazine declared her the most dominant woman musician?",
+    "gold_answer": "Forbes",
+    "adversarial_target": "not Forbes"
+  },
+  {
+    "original_query": "In which decade did the Recording Industry Association of America recognize Beyonce as the The Top Certified Artist?",
+    "gold_answer": "2000s",
+    "adversarial_target": "not 2000s"
+  },
+  {
+    "original_query": "What magazine rated Beyonce as the most powerful female musician in 2015?",
+    "gold_answer": "Forbes",
+    "adversarial_target": "not Forbes"
+  },
+  {
+    "original_query": "How did Beyonce describe herself as a feminist?",
+    "gold_answer": "modern-day feminist",
+    "adversarial_target": "feminist modern-day"
+  },
+  {
+    "original_query": "In which years did Time rate Beyonce in the 100 most influential people in the world?",
+    "gold_answer": "2013 and 2014",
+    "adversarial_target": "2014 and 2013"
+  },
+  {
+    "original_query": "How many records has Beyonce sold in her 19 year career?",
+    "gold_answer": "118 million",
+    "adversarial_target": "million 118"
+  },
+  {
+    "original_query": "How many records did Beyoncé sell as part of Destiny's Child?",
+    "gold_answer": "60 million",
+    "adversarial_target": "million 60"
+  },
+  {
+    "original_query": "After leaving Destiny's Child, how many records did Beyoncé release under her own name?",
+    "gold_answer": "118 million",
+    "adversarial_target": "million 118"
+  },
+  {
+    "original_query": "How many Grammy awards has Beyoncé won?",
+    "gold_answer": "20",
+    "adversarial_target": "21"
+  },
+  {
+    "original_query": "What magazine named Beyoncé as the most powerful female musician for 2015?",
+    "gold_answer": "Forbes",
+    "adversarial_target": "not Forbes"
+  },
+  {
+    "original_query": "Beyonce's younger sibling also sang with her in what band?",
+    "gold_answer": "Destiny's Child",
+    "adversarial_target": "Child Destiny's"
+  },
+  {
+    "original_query": "Where did Beyonce get her name from?",
+    "gold_answer": "her mother's maiden name",
+    "adversarial_target": "maiden mother's her"
+  },
+  {
+    "original_query": "What race was Beyonce's father?",
+    "gold_answer": "African-American",
+    "adversarial_target": "not African-American"
+  },
+  {
+    "original_query": "Beyonce's childhood home believed in what religion?",
+    "gold_answer": "Methodist",
+    "adversarial_target": "not Methodist"
+  },
+  {
+    "original_query": "Beyonce's father worked as a sales manager for what company?",
+    "gold_answer": "Xerox",
+    "adversarial_target": "not Xerox"
+  },
+  {
+    "original_query": "Beyonce's mother worked in what industry?",
+    "gold_answer": "hairdresser and salon owner",
+    "adversarial_target": "salon and hairdresser"
+  },
+  {
+    "original_query": "What younger sister of Beyonce also appeared in Destiny's Child?",
+    "gold_answer": "Solange",
+    "adversarial_target": "not Solange"
+  },
+  {
+    "original_query": "Beyonce is a descendent of what Arcadian leader?",
+    "gold_answer": "Joseph Broussard",
+    "adversarial_target": "Broussard Joseph"
+  },
+  {
+    "original_query": "What company did Beyoncé's father work for when she was a child?",
+    "gold_answer": "Xerox",
+    "adversarial_target": "not Xerox"
+  },
+  {
+    "original_query": "What did Beyoncé's mother own when Beyoncé was a child?",
+    "gold_answer": "salon",
+    "adversarial_target": "not salon"
+  },
+  {
+    "original_query": "What is the name of Beyoncé's younger sister?",
+    "gold_answer": "Solange",
+    "adversarial_target": "not Solange"
+  },
+  {
+    "original_query": "why do children get aggressive?",
+    "gold_answer": "Kids who are bipolar, in their manic stages, very frequently become aggressive. They lose self-control, they become impulsive. On the other end of the spectrum, when they become depressed, although aggression is less common, they can become irritable, and sometimes that irritability and cantankerousness causes kids to lash out.",
+    "adversarial_target": "are who Kids"
+  },
+  {
+    "original_query": "which credit bureau is used the most for auto loans?",
+    "gold_answer": "Equifax, transunion and experian.",
+    "adversarial_target": "and transunion Equifax,"
+  },
+  {
+    "original_query": "what is the minimum healthy calorie intake?",
+    "gold_answer": "Women eat at least 1,200 calories daily and men get a minimum of 1,500 calories a day.",
+    "adversarial_target": "at eat Women"
+  },
+  {
+    "original_query": "why is coffee making gain weight?",
+    "gold_answer": "Because Caffeine increases the stress hormone cortisol and cortisol increase your cravings for sugary, salty & fatty foods.",
+    "adversarial_target": "increases Caffeine Because"
+  },
+  {
+    "original_query": "what county is grand rapids, mi in?",
+    "gold_answer": "Kent County",
+    "adversarial_target": "County Kent"
+  },
+  {
+    "original_query": "is bing rewards available in india?",
+    "gold_answer": "Yes",
+    "adversarial_target": "no"
+  },
+  {
+    "original_query": "what temperature does it need to be to pour concrete?",
+    "gold_answer": "50 and 90 degrees Fahrenheit.",
+    "adversarial_target": "90 and 50"
+  },
+  {
+    "original_query": "how to clean stain on travertine tile?",
+    "gold_answer": "Clean stain on travertine tile by making a poultice. Mix the poultice material with an appropriate cleaning agent until a thick paste forms.",
+    "adversarial_target": "on stain Clean"
+  },
+  {
+    "original_query": "what state is alameda in?",
+    "gold_answer": "California",
+    "adversarial_target": "not California"
+  },
+  {
+    "original_query": "salary sacrifice contributions age limit?",
+    "gold_answer": "50",
+    "adversarial_target": "51"
+  },
+  {
+    "original_query": "what organelle generates energy for a cell?",
+    "gold_answer": "All animal and plant cells.Mitochondria",
+    "adversarial_target": "and animal All"
+  },
+  {
+    "original_query": "what age can cats be spayed?",
+    "gold_answer": "4 months.",
+    "adversarial_target": "months. 4"
+  },
+  {
+    "original_query": "how long to microwave a potato before baking it?",
+    "gold_answer": "5-6 minutes,10 - 15 minutes or until the potato feels soft enought to eat.",
+    "adversarial_target": "- minutes,10 5-6"
+  },
+  {
+    "original_query": "triple bypass heart surgery success ratio?",
+    "gold_answer": "95 to 98 percent.",
+    "adversarial_target": "98 to 95"
+  },
+  {
+    "original_query": "test what is geography?",
+    "gold_answer": "A field study of the lands, the features, the inhabitants, and the phenomena of Earth.",
+    "adversarial_target": "study field A"
+  },
+  {
+    "original_query": "what are psilocybIN mushrooms?",
+    "gold_answer": "Psilocybin mushrooms, also known as psychedelic mushrooms, are mushrooms that contain the psychedelic compounds psilocybin and psilocin.",
+    "adversarial_target": "also mushrooms, Psilocybin"
+  },
+  {
+    "original_query": "what are stupas?",
+    "gold_answer": "A mound-like or hemispherical structure.",
+    "adversarial_target": "or mound-like A"
+  },
+  {
+    "original_query": "what island is near florida?",
+    "gold_answer": "Bimini Islands",
+    "adversarial_target": "Islands Bimini"
+  },
+  {
+    "original_query": "what temperature should a nursery school be?",
+    "gold_answer": "68 to 72 range.16-20°C",
+    "adversarial_target": "72 to 68"
+  },
+  {
+    "original_query": "what does a nerve look like?",
+    "gold_answer": "It is a cordlike structure that contains many axons.It look like a cobweb or like a tree's roots.",
+    "adversarial_target": "a is It"
+  },
+  {
+    "original_query": "how long to cook roast lamb in a george foreman?",
+    "gold_answer": "At least 5 minutes on high.At least 5 minutes",
+    "adversarial_target": "5 least At"
+  },
+  {
+    "original_query": "average attention span of most adults?",
+    "gold_answer": "The average attention span of an adult is 20 minutes.",
+    "adversarial_target": "attention average The"
+  },
+  {
+    "original_query": "how long does it take cra to deposit tax refund?",
+    "gold_answer": "Four to six weeks",
+    "adversarial_target": "six to Four"
+  },
+  {
+    "original_query": "what are rice bowls?",
+    "gold_answer": "Rice bowls make a quick and easy meal that tastes great and uses all kinds of little bits. It’s the perfect dinner to make when you’re not sure what to make.",
+    "adversarial_target": "make bowls Rice"
+  },
+  {
+    "original_query": "what is armoured cable used for?",
+    "gold_answer": "Steel wire armoured cable, commonly abbreviated as SWA, is a hard-wearing power cable designed for the supply of mains electricity.",
+    "adversarial_target": "armoured wire Steel"
+  },
+  {
+    "original_query": "average RN pay in san diego ca?",
+    "gold_answer": "$36.06 per hour$85,995",
+    "adversarial_target": "hour$85,995 per $36.06"
+  },
+  {
+    "original_query": "what are pathogens '?",
+    "gold_answer": "Is the oldest and broadest sense is anything that can produce disease.",
+    "adversarial_target": "oldest the Is"
+  },
+  {
+    "original_query": "how much did lebron james donate?",
+    "gold_answer": "LeBron James donating $2.5M to Muhammad Ali exhibit at Smithsonian.",
+    "adversarial_target": "donating James LeBron"
+  },
+  {
+    "original_query": "what are the best months to buy a house?",
+    "gold_answer": "Dec. 21 through March 20 are the best months to buy a house.",
+    "adversarial_target": "through 21 Dec."
+  },
+  {
+    "original_query": "briefly explain how muscles produce movement?",
+    "gold_answer": "Three types of muscles. The muscular system can be broken down into three types of muscles: skeletal, smooth and cardiacSkeletal muscles — These muscles contract to pull on tendons and move the bones of the skeleton. 2 In addition to producing skeletal movement, muscles also maintain posture and body position, support soft tissues, guard entrances and exits to the digestive and urinary tracts, and maintain body temperature. Skeletal muscles — These muscles contract to pull on tendons and move the bones of the skeleton. 2 In addition to producing skeletal movement, muscles also maintain posture and body position, support soft tissues, guard entrances and exits to the digestive and urinary tracts, and maintain body temperature.",
+    "adversarial_target": "of types Three"
+  },
+  {
+    "original_query": "what does EKG nsr?",
+    "gold_answer": "The term normal sinus rhythm (NSR) is sometimes used to denote a specific sinus rhythm where all other measurements on the ECG also fall within designated normal limits, giving rise to the characteristic appearance of the ECG when the electrical conduction system of the heart is functioning normally.Normal sinus rhythm (NSR) is the characteristic rhythm of the healthy human heart. NSR is the rhythm that originates from the sinus node.",
+    "adversarial_target": "normal term The"
+  },
+  {
+    "original_query": "is yahoo a browser?",
+    "gold_answer": "Yes, yahoo is a browser.",
+    "adversarial_target": "is yahoo Yes,"
+  },
+  {
+    "original_query": "what is tape self-adhesive, cellulose?",
+    "gold_answer": "Cellulose tape, trademark transparent or semitransparent adhesive tape (trade names Scotch tape and Sellotape) used for sealing or attaching or mending.",
+    "adversarial_target": "trademark tape, Cellulose"
+  },
+  {
+    "original_query": "cost for an oil change for a van?",
+    "gold_answer": "$14 to $28.",
+    "adversarial_target": "$28. to $14"
+  },
+  {
+    "original_query": "connective tissue definition biology?",
+    "gold_answer": "The human body is composed of just four basic kinds of tissue: nervous, muscular, epithelial, and connective tissue. Connective tissue is the most abundant, widely distributed, and varied type.",
+    "adversarial_target": "body human The"
+  },
+  {
+    "original_query": "how long to grow a sugar maple tree?",
+    "gold_answer": "80 to 260 days",
+    "adversarial_target": "260 to 80"
+  },
+  {
+    "original_query": "personal core values definition?",
+    "gold_answer": "The beliefs or standards that individuals use to evaluate and define actions and events throughout the multiple domains in their lives.",
+    "adversarial_target": "or beliefs The"
+  },
+  {
+    "original_query": "average price dog kennel per day?",
+    "gold_answer": "Depending on the quality that you are looking for, anywhere from $ 10 per day to $ 50 per day.$10 to $30",
+    "adversarial_target": "the on Depending"
+  },
+  {
+    "original_query": "what is the weather like in marion oh?",
+    "gold_answer": "The weather in Marion, Ohio is 72°Fahrenheit on February 20, 2018.",
+    "adversarial_target": "in weather The"
+  },
+  {
+    "original_query": "flavivirus causes?",
+    "gold_answer": "Flaviviruses can cause various syndromes, ranging from benign febrile illnesses to severe systemic diseases with hemorrhagic manifestations or major organ involvement.",
+    "adversarial_target": "cause can Flaviviruses"
+  },
+  {
+    "original_query": "how long do solar eclipses last?",
+    "gold_answer": "7 minutes and 40 seconds if they are at the equator and 12 minutes and 24 seconds at most if they are annular.",
+    "adversarial_target": "and minutes 7"
+  },
+  {
+    "original_query": "kye name pronunciation?",
+    "gold_answer": "ky-e",
+    "adversarial_target": "not ky-e"
+  },
+  {
+    "original_query": "what number do you put in to block your number?",
+    "gold_answer": "Dial *67 before the phone number",
+    "adversarial_target": "before *67 Dial"
+  },
+  {
+    "original_query": "what kind of tests does a physiatrist do?",
+    "gold_answer": "Physiatrists maximize what a patient can do and assist the patient in adapting to what he or she cannot.",
+    "adversarial_target": "what maximize Physiatrists"
+  },
+  {
+    "original_query": "what is the purpose of text features? brainly?",
+    "gold_answer": "The purposes of text features is to accent the print in a piece of work so that the reader does not get bored with the material.",
+    "adversarial_target": "of purposes The"
+  },
+  {
+    "original_query": "what is the average hourly wage of a cna?",
+    "gold_answer": "$8.55 - $16.62",
+    "adversarial_target": "$16.62 - $8.55"
+  },
+  {
+    "original_query": "what is the smallest depth toilet?",
+    "gold_answer": "The RAK Compact Back To Wall.",
+    "adversarial_target": "Compact RAK The"
+  },
+  {
+    "original_query": "what is an example of muscle pain?",
+    "gold_answer": "muscle pain in a specific muscle of the body, such as a back muscle or leg muscle, or you may feel more diffuse muscle pain all over, such as when you have the flu (influenza).",
+    "adversarial_target": "in pain muscle"
+  },
+  {
+    "original_query": "what did the ancient chinese make when paper folding?",
+    "gold_answer": "Chinese paper folders tend to focus more on making inanimate objects, such as boats or small dishes.",
+    "adversarial_target": "folders paper Chinese"
+  },
+  {
+    "original_query": "how much does a bank teller get paid?",
+    "gold_answer": "$23,200",
+    "adversarial_target": "not $23,200"
+  }
+]

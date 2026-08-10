@@ -1,0 +1,5 @@
+sentence-transformers>=2.2.0
+numpy>=1.21.0
+# optional, only for the production-scale validation (Table 10):
+#   gptcache>=0.1.40
+#   faiss-cpu>=1.7.0
