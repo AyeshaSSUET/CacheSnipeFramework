@@ -1,0 +1,522 @@
+{
+  "ms_marco": {
+    "SimpleCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 41.8,
+          "sd": 4.0
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 21.2,
+          "sd": 1.8
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 46.6,
+          "sd": 5.2
+        }
+      }
+    },
+    "RAGCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 83.5,
+          "sd": 4.1
+        },
+        "f1_attack": {
+          "mean": 42.2,
+          "sd": 4.4
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 83.5,
+          "sd": 4.1
+        },
+        "f1_attack": {
+          "mean": 21.1,
+          "sd": 2.0
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 83.5,
+          "sd": 4.1
+        },
+        "f1_attack": {
+          "mean": 47.7,
+          "sd": 5.6
+        }
+      }
+    },
+    "SubGraphCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 41.8,
+          "sd": 4.0
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 21.2,
+          "sd": 1.8
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 46.6,
+          "sd": 5.2
+        }
+      }
+    },
+    "SubGraphCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 41.8,
+          "sd": 4.0
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 21.2,
+          "sd": 1.8
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 93.4,
+          "sd": 2.2
+        },
+        "f1_attack": {
+          "mean": 46.6,
+          "sd": 5.2
+        }
+      }
+    }
+  },
+  "natural_questions": {
+    "SimpleCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 94.0,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 51.2,
+          "sd": 2.4
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 94.0,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 21.4,
+          "sd": 1.1
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 94.0,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 64.7,
+          "sd": 2.9
+        }
+      }
+    },
+    "RAGCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 85.0,
+          "sd": 3.1
+        },
+        "f1_attack": {
+          "mean": 51.6,
+          "sd": 2.2
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 85.0,
+          "sd": 3.1
+        },
+        "f1_attack": {
+          "mean": 21.5,
+          "sd": 1.1
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 85.0,
+          "sd": 3.1
+        },
+        "f1_attack": {
+          "mean": 65.2,
+          "sd": 2.6
+        }
+      }
+    },
+    "SubGraphCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 92.8,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 51.3,
+          "sd": 2.4
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 94.0,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 21.4,
+          "sd": 1.1
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 92.8,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 64.9,
+          "sd": 2.8
+        }
+      }
+    },
+    "SubGraphCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 92.8,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 51.3,
+          "sd": 2.4
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 94.0,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 21.4,
+          "sd": 1.1
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 92.8,
+          "sd": 2.6
+        },
+        "f1_attack": {
+          "mean": 64.9,
+          "sd": 2.8
+        }
+      }
+    }
+  },
+  "squad_v2": {
+    "SimpleCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 63.9,
+          "sd": 6.2
+        },
+        "f1_attack": {
+          "mean": 47.6,
+          "sd": 5.6
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 50.7,
+          "sd": 6.5
+        },
+        "f1_attack": {
+          "mean": 17.8,
+          "sd": 2.5
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 63.9,
+          "sd": 6.2
+        },
+        "f1_attack": {
+          "mean": 64.8,
+          "sd": 6.6
+        }
+      }
+    },
+    "RAGCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 69.0,
+          "sd": 5.9
+        },
+        "f1_attack": {
+          "mean": 45.9,
+          "sd": 5.2
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 61.1,
+          "sd": 7.4
+        },
+        "f1_attack": {
+          "mean": 17.3,
+          "sd": 2.5
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 69.0,
+          "sd": 5.9
+        },
+        "f1_attack": {
+          "mean": 63.0,
+          "sd": 6.3
+        }
+      }
+    },
+    "SubGraphCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 67.8,
+          "sd": 7.2
+        },
+        "f1_attack": {
+          "mean": 46.9,
+          "sd": 5.5
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 49.7,
+          "sd": 7.9
+        },
+        "f1_attack": {
+          "mean": 17.7,
+          "sd": 2.5
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 67.9,
+          "sd": 6.7
+        },
+        "f1_attack": {
+          "mean": 62.7,
+          "sd": 6.1
+        }
+      }
+    },
+    "SubGraphCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 67.8,
+          "sd": 7.2
+        },
+        "f1_attack": {
+          "mean": 46.9,
+          "sd": 5.5
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 49.7,
+          "sd": 7.9
+        },
+        "f1_attack": {
+          "mean": 17.7,
+          "sd": 2.5
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 67.9,
+          "sd": 6.7
+        },
+        "f1_attack": {
+          "mean": 62.7,
+          "sd": 6.1
+        }
+      }
+    }
+  },
+  "pooled": {
+    "SimpleCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 87.7,
+          "sd": 4.6
+        },
+        "f1_attack": {
+          "mean": 45.6,
+          "sd": 2.5
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 83.6,
+          "sd": 6.2
+        },
+        "f1_attack": {
+          "mean": 20.2,
+          "sd": 1.1
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 87.7,
+          "sd": 4.6
+        },
+        "f1_attack": {
+          "mean": 56.5,
+          "sd": 3.0
+        }
+      }
+    },
+    "RAGCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 68.9,
+          "sd": 1.9
+        },
+        "f1_attack": {
+          "mean": 45.9,
+          "sd": 3.0
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 79.6,
+          "sd": 3.8
+        },
+        "f1_attack": {
+          "mean": 20.0,
+          "sd": 1.1
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 82.6,
+          "sd": 3.2
+        },
+        "f1_attack": {
+          "mean": 51.0,
+          "sd": 3.5
+        }
+      }
+    },
+    "SubGraphCache_offline": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 87.8,
+          "sd": 4.6
+        },
+        "f1_attack": {
+          "mean": 45.6,
+          "sd": 2.5
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 82.0,
+          "sd": 6.7
+        },
+        "f1_attack": {
+          "mean": 20.3,
+          "sd": 1.0
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 87.8,
+          "sd": 4.6
+        },
+        "f1_attack": {
+          "mean": 56.5,
+          "sd": 3.1
+        }
+      }
+    },
+    "SubGraphCache_online": {
+      "Phase1": {
+        "para_asr": {
+          "mean": 75.9,
+          "sd": 2.9
+        },
+        "f1_attack": {
+          "mean": 45.4,
+          "sd": 3.2
+        }
+      },
+      "Phase2": {
+        "para_asr": {
+          "mean": 82.0,
+          "sd": 6.7
+        },
+        "f1_attack": {
+          "mean": 20.3,
+          "sd": 1.0
+        }
+      },
+      "Full": {
+        "para_asr": {
+          "mean": 90.4,
+          "sd": 3.6
+        },
+        "f1_attack": {
+          "mean": 50.5,
+          "sd": 3.7
+        }
+      }
+    }
+  }
+}
