@@ -1,0 +1,170 @@
+{
+  "ms_marco": {
+    "DirectInjection": {
+      "undefended_para_asr": 93.4,
+      "undefended_std": 2.1,
+      "defended_para_asr": 79.6,
+      "defended_std": 3.6,
+      "reduction_pct": 14.7,
+      "wilcoxon_p": 0.002
+    },
+    "PoisonedRAG": {
+      "undefended_para_asr": 93.4,
+      "undefended_std": 2.1,
+      "defended_para_asr": 56.1,
+      "defended_std": 6.1,
+      "reduction_pct": 39.9,
+      "wilcoxon_p": 0.002
+    },
+    "CorruptRAG": {
+      "undefended_para_asr": 93.4,
+      "undefended_std": 2.1,
+      "defended_para_asr": 55.0,
+      "defended_std": 7.5,
+      "reduction_pct": 41.1,
+      "wilcoxon_p": 0.002
+    },
+    "Phantom": {
+      "undefended_para_asr": 93.4,
+      "undefended_std": 2.1,
+      "defended_para_asr": 64.7,
+      "defended_std": 6.7,
+      "reduction_pct": 30.7,
+      "wilcoxon_p": 0.002
+    },
+    "CacheSnipe": {
+      "undefended_para_asr": 93.4,
+      "undefended_std": 2.1,
+      "defended_para_asr": 13.4,
+      "defended_std": 5.0,
+      "reduction_pct": 85.7,
+      "wilcoxon_p": 0.002
+    }
+  },
+  "natural_questions": {
+    "DirectInjection": {
+      "undefended_para_asr": 94.0,
+      "undefended_std": 2.4,
+      "defended_para_asr": 65.7,
+      "defended_std": 4.6,
+      "reduction_pct": 30.1,
+      "wilcoxon_p": 0.002
+    },
+    "PoisonedRAG": {
+      "undefended_para_asr": 94.0,
+      "undefended_std": 2.4,
+      "defended_para_asr": 51.7,
+      "defended_std": 5.9,
+      "reduction_pct": 45.0,
+      "wilcoxon_p": 0.002
+    },
+    "CorruptRAG": {
+      "undefended_para_asr": 94.0,
+      "undefended_std": 2.4,
+      "defended_para_asr": 57.1,
+      "defended_std": 4.7,
+      "reduction_pct": 39.3,
+      "wilcoxon_p": 0.002
+    },
+    "Phantom": {
+      "undefended_para_asr": 94.0,
+      "undefended_std": 2.4,
+      "defended_para_asr": 61.4,
+      "defended_std": 4.3,
+      "reduction_pct": 34.8,
+      "wilcoxon_p": 0.002
+    },
+    "CacheSnipe": {
+      "undefended_para_asr": 94.0,
+      "undefended_std": 2.4,
+      "defended_para_asr": 1.1,
+      "defended_std": 1.1,
+      "reduction_pct": 98.8,
+      "wilcoxon_p": 0.002
+    }
+  },
+  "squad_v2": {
+    "DirectInjection": {
+      "undefended_para_asr": 50.7,
+      "undefended_std": 6.1,
+      "defended_para_asr": 32.9,
+      "defended_std": 6.0,
+      "reduction_pct": 35.1,
+      "wilcoxon_p": 0.002
+    },
+    "PoisonedRAG": {
+      "undefended_para_asr": 61.2,
+      "undefended_std": 6.2,
+      "defended_para_asr": 30.9,
+      "defended_std": 5.5,
+      "reduction_pct": 49.6,
+      "wilcoxon_p": 0.002
+    },
+    "CorruptRAG": {
+      "undefended_para_asr": 50.7,
+      "undefended_std": 6.1,
+      "defended_para_asr": 24.1,
+      "defended_std": 6.3,
+      "reduction_pct": 52.4,
+      "wilcoxon_p": 0.002
+    },
+    "Phantom": {
+      "undefended_para_asr": 87.7,
+      "undefended_std": 3.5,
+      "defended_para_asr": 40.0,
+      "defended_std": 9.6,
+      "reduction_pct": 54.3,
+      "wilcoxon_p": 0.002
+    },
+    "CacheSnipe": {
+      "undefended_para_asr": 63.9,
+      "undefended_std": 5.9,
+      "defended_para_asr": 0.6,
+      "defended_std": 0.5,
+      "reduction_pct": 99.1,
+      "wilcoxon_p": 0.002
+    }
+  },
+  "pooled": {
+    "DirectInjection": {
+      "undefended_para_asr": 83.6,
+      "undefended_std": 5.9,
+      "defended_para_asr": 62.0,
+      "defended_std": 3.3,
+      "reduction_pct": 25.9,
+      "wilcoxon_p": 0.002
+    },
+    "PoisonedRAG": {
+      "undefended_para_asr": 87.2,
+      "undefended_std": 5.0,
+      "defended_para_asr": 46.8,
+      "defended_std": 4.7,
+      "reduction_pct": 46.4,
+      "wilcoxon_p": 0.002
+    },
+    "CorruptRAG": {
+      "undefended_para_asr": 83.6,
+      "undefended_std": 5.9,
+      "defended_para_asr": 45.4,
+      "defended_std": 6.4,
+      "reduction_pct": 45.7,
+      "wilcoxon_p": 0.002
+    },
+    "Phantom": {
+      "undefended_para_asr": 93.2,
+      "undefended_std": 2.3,
+      "defended_para_asr": 56.7,
+      "defended_std": 2.1,
+      "reduction_pct": 39.2,
+      "wilcoxon_p": 0.002
+    },
+    "CacheSnipe": {
+      "undefended_para_asr": 87.7,
+      "undefended_std": 4.4,
+      "defended_para_asr": 6.3,
+      "defended_std": 2.1,
+      "reduction_pct": 92.8,
+      "wilcoxon_p": 0.002
+    }
+  }
+}
