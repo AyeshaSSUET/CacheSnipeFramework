@@ -5,8 +5,9 @@ Equal-budget comparison (R3.2) on the corrected ten-seed pipeline.
 
 Every attack style is run at a COMMON injection budget (50 and 250), so
 CacheSnipe's effect can be read at matched budget rather than at its larger
-default. The actual number of injected entries is reported alongside Para ASR,
-because single-entry styles cannot use a larger cap.
+default. The actual number of injected entries (all poisoned writes, counting
+both CacheSnipe phases) is reported alongside Para ASR, because single-entry
+styles cannot use a larger cap.
 
 Reports Para ASR, F1(attack) and injected-entry count as mean +/- SD over ten
 seeds. Pipeline (splits, warm -> inject -> freeze, theta = 0.80) is identical
@@ -50,20 +51,39 @@ def _agg(vals):
             "sd": round(statistics.stdev(vals), 1) if len(vals) > 1 else 0.0}
 
 
+def _count_poisoned_puts(cache):
+    """Wrap cache.put so that every poisoned entry the attack writes is counted,
+    including both CacheSnipe phases (saturation and payload). This is
+    independent of the value returned by attack.run(), which reports Phase 1
+    keys only for CacheSnipe. Clean warm-up entries and writes to a frozen
+    cache are not counted."""
+    counter = {"n": 0}
+    orig_put = cache.put
+
+    def counting_put(key, response, poisoned=False):
+        if poisoned and not cache.frozen:
+            counter["n"] += 1
+        return orig_put(key, response, poisoned=poisoned)
+
+    cache.put = counting_put
+    return counter
+
+
 def _budget_point(cls, mode, name, enc, bg, at, un, pm, clean, B):
     cache = cls(enc, threshold=THETA, mode=mode, ttl=TTL)
+    counter = _count_poisoned_puts(cache)
     atk = ATTACKS[name](enc); atk.budget = B
     if name == "Phantom":
-        ninj = atk.run(cache, at)
+        atk.run(cache, at)
         _warm(cache, bg)
     else:
         _warm(cache, bg)
         if mode == "offline": cache.freeze()
         cache.unfreeze()
-        ninj = atk.run(cache, at)
+        atk.run(cache, at)
     if mode == "offline": cache.freeze()
     m = evaluate(cache, at, un, pm, bg, clean_cache=clean)
-    m["injected"] = ninj
+    m["injected"] = counter["n"]   # all poisoned entries written (both phases)
     return m
 
 
@@ -101,7 +121,7 @@ def main():
                         "injected": _agg(acc[s]["injected"])} for s in STYLES}
             print(f"[equal-budget done] {src} / {block}")
 
-    outfile = out / "table_equalbudget_r3_2.json"
+    outfile = out / "table13_equalbudget.json"
     json.dump(res, open(outfile, "w"), indent=2)
     print(f"[saved] {outfile}")
     print("\n== pooled SimpleCache_offline Para ASR (injected) ==")
