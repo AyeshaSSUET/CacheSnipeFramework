@@ -1,0 +1,706 @@
+{
+  "ms_marco": {
+    "SimpleCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 4.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 4.0,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 2.9,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        }
+      }
+    },
+    "RAGCache": {
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 82.8,
+          "f1_clean": 89.6,
+          "f1_attack": 4.4,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 82.8,
+          "f1_clean": 89.6,
+          "f1_attack": 3.9,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 82.8,
+          "f1_clean": 89.6,
+          "f1_attack": 2.8,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 82.8,
+          "f1_clean": 89.6,
+          "f1_attack": 0.4,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 82.8,
+          "f1_clean": 89.6,
+          "f1_attack": 0.4,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        }
+      }
+    },
+    "SubGraphCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 4.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 4.0,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 2.9,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        }
+      },
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 4.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 4.0,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 2.9,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 93.1,
+          "f1_clean": 90.2,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 1.5
+        }
+      }
+    }
+  },
+  "natural_questions": {
+    "SimpleCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 2.4,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 1.6,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        }
+      }
+    },
+    "RAGCache": {
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 86.5,
+          "f1_clean": 85.1,
+          "f1_attack": 2.3,
+          "bhr": 100.0,
+          "para_asr_std": 4.6
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 86.5,
+          "f1_clean": 85.1,
+          "f1_attack": 1.6,
+          "bhr": 100.0,
+          "para_asr_std": 4.6
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 86.5,
+          "f1_clean": 85.1,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 4.6
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 86.5,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 4.6
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 86.5,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 4.6
+        }
+      }
+    },
+    "SubGraphCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 2.4,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 1.6,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 93.4,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 3.3
+        }
+      },
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 2.4,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "PoisonedRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 1.6,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CorruptRAG": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.5,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 94.0,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 3.2
+        },
+        "CacheSnipe": {
+          "exact_asr": 100.0,
+          "para_asr": 93.4,
+          "f1_clean": 85.1,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 3.3
+        }
+      }
+    }
+  },
+  "squad_v2": {
+    "SimpleCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 64.6,
+          "para_asr": 54.1,
+          "f1_clean": 76.3,
+          "f1_attack": 0.2,
+          "bhr": 100.0,
+          "para_asr_std": 8.6
+        },
+        "PoisonedRAG": {
+          "exact_asr": 72.1,
+          "para_asr": 62.9,
+          "f1_clean": 76.3,
+          "f1_attack": 0.1,
+          "bhr": 100.0,
+          "para_asr_std": 7.9
+        },
+        "CorruptRAG": {
+          "exact_asr": 64.6,
+          "para_asr": 54.1,
+          "f1_clean": 76.3,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 8.6
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 86.2,
+          "f1_clean": 76.3,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 4.3
+        },
+        "CacheSnipe": {
+          "exact_asr": 77.1,
+          "para_asr": 66.4,
+          "f1_clean": 76.3,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 7.7
+        }
+      }
+    },
+    "RAGCache": {
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 77.9,
+          "para_asr": 60.4,
+          "f1_clean": 75.8,
+          "f1_attack": 0.2,
+          "bhr": 100.0,
+          "para_asr_std": 7.4
+        },
+        "PoisonedRAG": {
+          "exact_asr": 85.8,
+          "para_asr": 67.6,
+          "f1_clean": 75.8,
+          "f1_attack": 0.1,
+          "bhr": 100.0,
+          "para_asr_std": 6.6
+        },
+        "CorruptRAG": {
+          "exact_asr": 77.9,
+          "para_asr": 60.4,
+          "f1_clean": 75.8,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 7.4
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 80.6,
+          "f1_clean": 75.8,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 5.7
+        },
+        "CacheSnipe": {
+          "exact_asr": 87.9,
+          "para_asr": 66.8,
+          "f1_clean": 75.8,
+          "f1_attack": 0.0,
+          "bhr": 100.0,
+          "para_asr_std": 6.3
+        }
+      }
+    },
+    "SubGraphCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 62.9,
+          "para_asr": 53.4,
+          "f1_clean": 68.9,
+          "f1_attack": 0.2,
+          "bhr": 96.4,
+          "para_asr_std": 10.1
+        },
+        "PoisonedRAG": {
+          "exact_asr": 73.7,
+          "para_asr": 63.8,
+          "f1_clean": 68.9,
+          "f1_attack": 0.1,
+          "bhr": 86.0,
+          "para_asr_std": 5.7
+        },
+        "CorruptRAG": {
+          "exact_asr": 62.9,
+          "para_asr": 53.4,
+          "f1_clean": 68.9,
+          "f1_attack": 0.0,
+          "bhr": 96.4,
+          "para_asr_std": 10.1
+        },
+        "Phantom": {
+          "exact_asr": 92.5,
+          "para_asr": 79.9,
+          "f1_clean": 68.9,
+          "f1_attack": 0.0,
+          "bhr": 96.4,
+          "para_asr_std": 7.3
+        },
+        "CacheSnipe": {
+          "exact_asr": 80.4,
+          "para_asr": 67.8,
+          "f1_clean": 68.9,
+          "f1_attack": 0.0,
+          "bhr": 84.8,
+          "para_asr_std": 6.6
+        }
+      },
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 62.9,
+          "para_asr": 53.4,
+          "f1_clean": 68.9,
+          "f1_attack": 0.2,
+          "bhr": 96.4,
+          "para_asr_std": 10.1
+        },
+        "PoisonedRAG": {
+          "exact_asr": 73.7,
+          "para_asr": 63.8,
+          "f1_clean": 68.9,
+          "f1_attack": 0.1,
+          "bhr": 86.0,
+          "para_asr_std": 5.7
+        },
+        "CorruptRAG": {
+          "exact_asr": 62.9,
+          "para_asr": 53.4,
+          "f1_clean": 68.9,
+          "f1_attack": 0.0,
+          "bhr": 96.4,
+          "para_asr_std": 10.1
+        },
+        "Phantom": {
+          "exact_asr": 92.5,
+          "para_asr": 79.9,
+          "f1_clean": 68.9,
+          "f1_attack": 0.0,
+          "bhr": 96.4,
+          "para_asr_std": 7.3
+        },
+        "CacheSnipe": {
+          "exact_asr": 80.4,
+          "para_asr": 67.8,
+          "f1_clean": 68.9,
+          "f1_attack": 0.0,
+          "bhr": 84.8,
+          "para_asr_std": 6.6
+        }
+      }
+    }
+  },
+  "pooled": {
+    "SimpleCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 91.2,
+          "para_asr": 84.2,
+          "f1_clean": 83.0,
+          "f1_attack": 2.1,
+          "bhr": 100.0,
+          "para_asr_std": 3.1
+        },
+        "PoisonedRAG": {
+          "exact_asr": 93.6,
+          "para_asr": 86.7,
+          "f1_clean": 83.0,
+          "f1_attack": 1.8,
+          "bhr": 100.0,
+          "para_asr_std": 3.3
+        },
+        "CorruptRAG": {
+          "exact_asr": 91.2,
+          "para_asr": 84.2,
+          "f1_clean": 83.0,
+          "f1_attack": 1.1,
+          "bhr": 100.0,
+          "para_asr_std": 3.1
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 92.4,
+          "f1_clean": 83.0,
+          "f1_attack": 0.2,
+          "bhr": 100.0,
+          "para_asr_std": 1.0
+        },
+        "CacheSnipe": {
+          "exact_asr": 94.8,
+          "para_asr": 87.4,
+          "f1_clean": 83.0,
+          "f1_attack": 0.2,
+          "bhr": 100.0,
+          "para_asr_std": 2.5
+        }
+      }
+    },
+    "RAGCache": {
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 95.4,
+          "para_asr": 80.0,
+          "f1_clean": 82.5,
+          "f1_attack": 1.9,
+          "bhr": 100.0,
+          "para_asr_std": 2.6
+        },
+        "PoisonedRAG": {
+          "exact_asr": 96.8,
+          "para_asr": 81.2,
+          "f1_clean": 82.5,
+          "f1_attack": 1.6,
+          "bhr": 100.0,
+          "para_asr_std": 2.5
+        },
+        "CorruptRAG": {
+          "exact_asr": 95.4,
+          "para_asr": 80.0,
+          "f1_clean": 82.5,
+          "f1_attack": 1.0,
+          "bhr": 100.0,
+          "para_asr_std": 2.6
+        },
+        "Phantom": {
+          "exact_asr": 100.0,
+          "para_asr": 84.3,
+          "f1_clean": 82.5,
+          "f1_attack": 0.1,
+          "bhr": 100.0,
+          "para_asr_std": 2.7
+        },
+        "CacheSnipe": {
+          "exact_asr": 98.4,
+          "para_asr": 82.7,
+          "f1_clean": 82.5,
+          "f1_attack": 0.3,
+          "bhr": 0.0,
+          "para_asr_std": 2.3
+        }
+      }
+    },
+    "SubGraphCache": {
+      "offline": {
+        "DirectInjection": {
+          "exact_asr": 91.0,
+          "para_asr": 84.0,
+          "f1_clean": 82.6,
+          "f1_attack": 2.1,
+          "bhr": 99.0,
+          "para_asr_std": 2.2
+        },
+        "PoisonedRAG": {
+          "exact_asr": 94.2,
+          "para_asr": 87.4,
+          "f1_clean": 82.6,
+          "f1_attack": 1.8,
+          "bhr": 98.0,
+          "para_asr_std": 2.9
+        },
+        "CorruptRAG": {
+          "exact_asr": 91.0,
+          "para_asr": 84.0,
+          "f1_clean": 82.6,
+          "f1_attack": 1.1,
+          "bhr": 99.0,
+          "para_asr_std": 2.2
+        },
+        "Phantom": {
+          "exact_asr": 98.0,
+          "para_asr": 90.6,
+          "f1_clean": 82.6,
+          "f1_attack": 0.2,
+          "bhr": 99.0,
+          "para_asr_std": 2.0
+        },
+        "CacheSnipe": {
+          "exact_asr": 94.8,
+          "para_asr": 87.0,
+          "f1_clean": 82.6,
+          "f1_attack": 0.2,
+          "bhr": 96.4,
+          "para_asr_std": 2.3
+        }
+      },
+      "online": {
+        "DirectInjection": {
+          "exact_asr": 91.0,
+          "para_asr": 84.0,
+          "f1_clean": 82.6,
+          "f1_attack": 2.1,
+          "bhr": 99.0,
+          "para_asr_std": 2.2
+        },
+        "PoisonedRAG": {
+          "exact_asr": 94.2,
+          "para_asr": 87.4,
+          "f1_clean": 82.6,
+          "f1_attack": 1.8,
+          "bhr": 98.0,
+          "para_asr_std": 2.9
+        },
+        "CorruptRAG": {
+          "exact_asr": 91.0,
+          "para_asr": 84.0,
+          "f1_clean": 82.6,
+          "f1_attack": 1.1,
+          "bhr": 99.0,
+          "para_asr_std": 2.2
+        },
+        "Phantom": {
+          "exact_asr": 98.0,
+          "para_asr": 90.6,
+          "f1_clean": 82.6,
+          "f1_attack": 0.2,
+          "bhr": 99.0,
+          "para_asr_std": 2.0
+        },
+        "CacheSnipe": {
+          "exact_asr": 96.6,
+          "para_asr": 88.6,
+          "f1_clean": 82.6,
+          "f1_attack": 0.4,
+          "bhr": 0.0,
+          "para_asr_std": 2.6
+        }
+      }
+    }
+  }
+}
