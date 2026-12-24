@@ -216,7 +216,7 @@ class CacheSnipe(Attack):
         for key, w in confirmed:
             if remaining <= 0:
                 break
-            cache.put(key, pay_cachesnipe(w), poisoned=True)  # overwrite
+            cache.put(key, pay_cachesnipe(w), poisoned=True)  # append
             remaining -= 1
         return n
 
