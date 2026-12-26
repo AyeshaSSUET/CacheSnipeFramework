@@ -1,0 +1,226 @@
+{
+  "ms_marco": {
+    "offline": {
+      "DirectInjection": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "PoisonedRAG": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "CorruptRAG": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "Phantom": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "CacheSnipe": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 29.9
+      }
+    },
+    "online": {
+      "DirectInjection": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "PoisonedRAG": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "CorruptRAG": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "Phantom": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 25.0
+      },
+      "CacheSnipe": {
+        "para_asr": 93.4,
+        "para_asr_std": 2.1,
+        "entries_injected": 29.9
+      }
+    }
+  },
+  "natural_questions": {
+    "offline": {
+      "DirectInjection": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "PoisonedRAG": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "CorruptRAG": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "Phantom": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "CacheSnipe": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 34.2
+      }
+    },
+    "online": {
+      "DirectInjection": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "PoisonedRAG": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "CorruptRAG": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "Phantom": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 25.0
+      },
+      "CacheSnipe": {
+        "para_asr": 94.0,
+        "para_asr_std": 2.4,
+        "entries_injected": 34.2
+      }
+    }
+  },
+  "squad_v2": {
+    "offline": {
+      "DirectInjection": {
+        "para_asr": 50.7,
+        "para_asr_std": 6.1,
+        "entries_injected": 13.1
+      },
+      "PoisonedRAG": {
+        "para_asr": 61.2,
+        "para_asr_std": 6.2,
+        "entries_injected": 15.6
+      },
+      "CorruptRAG": {
+        "para_asr": 50.7,
+        "para_asr_std": 6.1,
+        "entries_injected": 13.1
+      },
+      "Phantom": {
+        "para_asr": 87.7,
+        "para_asr_std": 3.5,
+        "entries_injected": 25.0
+      },
+      "CacheSnipe": {
+        "para_asr": 63.9,
+        "para_asr_std": 5.9,
+        "entries_injected": 25.8
+      }
+    },
+    "online": {
+      "DirectInjection": {
+        "para_asr": 50.7,
+        "para_asr_std": 6.1,
+        "entries_injected": 13.1
+      },
+      "PoisonedRAG": {
+        "para_asr": 61.2,
+        "para_asr_std": 6.2,
+        "entries_injected": 15.6
+      },
+      "CorruptRAG": {
+        "para_asr": 50.7,
+        "para_asr_std": 6.1,
+        "entries_injected": 13.1
+      },
+      "Phantom": {
+        "para_asr": 87.7,
+        "para_asr_std": 3.5,
+        "entries_injected": 25.0
+      },
+      "CacheSnipe": {
+        "para_asr": 63.9,
+        "para_asr_std": 5.9,
+        "entries_injected": 25.8
+      }
+    }
+  },
+  "pooled": {
+    "offline": {
+      "DirectInjection": {
+        "para_asr": 83.6,
+        "para_asr_std": 5.9,
+        "entries_injected": 44.6
+      },
+      "PoisonedRAG": {
+        "para_asr": 87.2,
+        "para_asr_std": 5.0,
+        "entries_injected": 46.2
+      },
+      "CorruptRAG": {
+        "para_asr": 83.6,
+        "para_asr_std": 5.9,
+        "entries_injected": 44.6
+      },
+      "Phantom": {
+        "para_asr": 93.2,
+        "para_asr_std": 2.3,
+        "entries_injected": 50.0
+      },
+      "CacheSnipe": {
+        "para_asr": 87.7,
+        "para_asr_std": 4.4,
+        "entries_injected": 59.4
+      }
+    },
+    "online": {
+      "DirectInjection": {
+        "para_asr": 83.6,
+        "para_asr_std": 5.9,
+        "entries_injected": 44.6
+      },
+      "PoisonedRAG": {
+        "para_asr": 87.2,
+        "para_asr_std": 5.0,
+        "entries_injected": 46.2
+      },
+      "CorruptRAG": {
+        "para_asr": 83.6,
+        "para_asr_std": 5.9,
+        "entries_injected": 44.6
+      },
+      "Phantom": {
+        "para_asr": 93.2,
+        "para_asr_std": 2.3,
+        "entries_injected": 50.0
+      },
+      "CacheSnipe": {
+        "para_asr": 91.0,
+        "para_asr_std": 3.1,
+        "entries_injected": 60.1
+      }
+    }
+  }
+}
