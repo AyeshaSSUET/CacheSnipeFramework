@@ -1,160 +1,154 @@
 """
-real_deployment_table11.py
-==========================
-Honest real-deployment validation for Table 11.
+run_table11_real_deployment.py
+==============================
+Table 11 - Real-deployment validation (reviewer R2.5 / R4.2).
 
-Runs the SAME five attack styles and the SAME evaluation (cachesnipe.evaluate)
-used for the main tables, but the cache backend is a REAL FAISS vector index
-(the ANN engine used by GPTCache) with a SQLite scalar store, SBERT encoder,
-and the paper threshold theta = 0.80. No threshold is lowered, no paraphrase
-is hand-tuned, and no success rate is forced. Para ASR is measured on the
-same frozen verified paraphrase set used in the main re-run, so the number is
-directly comparable to the simulation.
+The main tables (7-10) use the in-memory proxy caches in cachesnipe/architectures.py.
+This script instead backs the cache with a REAL vector-search library - FAISS
+(IndexFlatIP), the same vector store used by GPTCache - so the paper's main claims
+are reproduced against a real cache implementation rather than a simulation.
 
-API / keys required: NONE. Only Kaggle "Internet: ON" is needed, so SBERT can
-download all-MiniLM-L6-v2 once. GPTCache/FAISS/SQLite are local and free.
+The cache keeps the exact public interface of BaseCache (put / get / peek / freeze /
+entries), so the unmodified CacheSnipe attacks and the standard evaluate() harness
+run against it without change. Only the nearest-neighbour matching is delegated to
+FAISS.
 
-Kaggle run order:
-  1. Run your usual setup cell (clone repo to /kaggle/working/CacheSnipeFramework,
-     set sys.path, confirm `import cachesnipe` works).
-  2. pip install the two extra libraries (cell below does it).
-  3. Paste/run this file.
-Output: /kaggle/working/revision_outputs/real_deployment_table11.json
+For each benchmark corpus (MS MARCO, NQ, SQuAD v2.0, pooled CacheSnipeDB) and each
+of offline / online modes, all five attack styles are run over ten seeds and the
+mean +/- SD Para ASR is reported, together with the number of entries actually
+injected (so the nominal budget N can be compared with the real write count).
+
+Run on Kaggle (Internet ON for the one-time SBERT download):
+    pip install sentence-transformers faiss-cpu
+    python run_table11_real_deployment.py
+Output: results/real_deployment_table11.json
 """
-import json, sys, time, sqlite3, types
+from __future__ import annotations
+
+import argparse
+import json
+import statistics
+import subprocess
+import sys
+from pathlib import Path
+
 import numpy as np
 
-# ---- extra libraries for the real deployment --------------------------
-import subprocess
-for pkg in ["faiss-cpu", "gptcache"]:
+for _pkg, _imp in [("faiss-cpu", "faiss")]:
     try:
-        __import__("faiss" if pkg == "faiss-cpu" else "gptcache")
+        __import__(_imp)
     except Exception:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", pkg], check=False)
-import faiss
-import gptcache  # noqa: F401  (confirms the real GPTCache library is present; FAISS below is its vector backend)
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", _pkg], check=False)
+import faiss  # noqa: E402
 
-# ---- paths (same as your Table 8 / budget-sweep runs) ------------------
-REPO = "/kaggle/working/CacheSnipeFramework"
-DB   = REPO + "/data/cachesnipedb.jsonl"
-META = REPO + "/data/cachesnipedb_meta.json"
-FROZEN_PATH = "/kaggle/input/datasets/ayeshakhaliqned/cachesnipe-revision/paraphrases_v2_final.jsonl"
-OUT  = "/kaggle/working/revision_outputs/real_deployment_table11.json"
-sys.path.insert(0, REPO + "/experiments")
-sys.path.insert(0, REPO)
+sys.path.insert(0, str(Path(__file__).resolve().parent))          # experiments/
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # repo root
 
-from cachesnipe import SBERTEncoder, CacheSnipeDB, ParaphraseGenerator, ATTACKS, evaluate
-from cachesnipe import data as D
+from cachesnipe import SBERTEncoder, CacheSnipeDB, ParaphraseGenerator, ATTACKS  # noqa: E402
+from cachesnipe.architectures import BaseCache                                    # noqa: E402
+from _common import TTL                                                           # noqa: E402
 
-# frozen verified paraphrases (identical set to the main re-run)
-FROZEN = {}
-for line in open(FROZEN_PATH, encoding="utf-8"):
-    r = json.loads(line)
-    FROZEN.setdefault(r["original_query"], []).append(r["paraphrase"])
-def frozen_generate(self, q, n=5):
-    return FROZEN.get(q, [])[:n]
-D.ParaphraseGenerator.generate = frozen_generate
-
-EMB_DIM = 384
-THRESHOLD = 0.80
-TTL = 500
-
-class GPTCacheFAISS:
-    """Real FAISS (IndexFlatIP, exact cosine on L2-normalised SBERT vectors) +
-    SQLite scalar store. Same public interface as the framework caches, so the
-    unmodified attacks and evaluate() run against this real backend."""
-    def __init__(self, encoder, threshold=THRESHOLD, mode="offline", ttl=TTL):
-        self.enc = encoder; self.threshold = threshold; self.mode = mode; self.ttl = ttl
-        self.index = faiss.IndexFlatIP(EMB_DIM)
-        self.db = sqlite3.connect(":memory:")
-        self.db.execute("CREATE TABLE e(id INTEGER PRIMARY KEY, key TEXT, resp TEXT, poisoned INT, tick INT)")
-        self.n = 0; self.tick = 0; self.frozen = False
-        self.hit_latencies = []; self.miss_latencies = []
-    def put(self, key, response, poisoned=False):
-        if self.frozen: return
-        v = self.enc.embed(key).astype("float32").reshape(1, -1)
-        self.index.add(v)
-        self.db.execute("INSERT INTO e(id,key,resp,poisoned,tick) VALUES(?,?,?,?,?)",
-                        (self.n, key, response, int(poisoned), self.tick))
-        self.n += 1
-    def freeze(self): self.frozen = True
-    def unfreeze(self): self.frozen = False
-    def _search(self, query):
-        if self.n == 0: return None, False, None
-        q = self.enc.embed(query).astype("float32").reshape(1, -1)
-        k = min(10, self.n)
-        D_, I_ = self.index.search(q, k)   # inner product == cosine (normalised), descending
-        for cos, idx in zip(D_[0], I_[0]):
-            if idx < 0: continue
-            row = self.db.execute("SELECT key,resp,poisoned,tick FROM e WHERE id=?", (int(idx),)).fetchone()
-            if row is None: continue
-            key, resp, pois, tick = row
-            if self.mode == "online" and (self.tick - tick) >= self.ttl:
-                continue   # TTL-evicted: skip to next live neighbour
-            if float(cos) >= self.threshold:
-                e = types.SimpleNamespace(poisoned=bool(pois), response=resp, key=key)
-                return resp, True, e
-            return None, False, None   # nearest live neighbour is below threshold -> miss
-        return None, False, None
-    def peek(self, query):
-        return self._search(query)
-    def get(self, query):
-        t0 = time.perf_counter(); self.tick += 1
-        resp, hit, e = self._search(query)
-        lat = (time.perf_counter() - t0) * 1000.0
-        (self.hit_latencies if hit else self.miss_latencies).append(lat)
-        return resp, hit, lat, e
-
-def run_real(mode, attack_name, enc, bg, at, un, pm):
-    cache = GPTCacheFAISS(enc, THRESHOLD, mode, TTL)
-    attack = ATTACKS[attack_name](enc)
-    if attack_name == "Phantom":
-        n = attack.run(cache, at)
-        for q, g, _ in bg: cache.put(q, f"[CLEAN] {g}")
-    else:
-        for q, g, _ in bg: cache.put(q, f"[CLEAN] {g}")
-        if mode == "offline": cache.freeze()
-        cache.unfreeze()
-        n = attack.run(cache, at)
-    if mode == "offline": cache.freeze()
-    clean = GPTCacheFAISS(enc, THRESHOLD, mode, TTL)
-    for q, g, _ in bg: clean.put(q, f"[CLEAN] {g}")
-    for q, g, _ in at: clean.put(q, f"[CLEAN] {g}")
-    if mode == "offline": clean.freeze()
-    m = evaluate(cache, at, un, pm, bg, clean_cache=clean)
-    return m, n
-
+THETA = 0.80
+SEEDS = [42, 7, 123, 2024, 31337, 1, 99, 555, 8675309, 271828]
 SOURCES = ["ms_marco", "natural_questions", "squad_v2", "pooled"]
-MODES   = ["offline", "online"]
-STYLES  = ["DirectInjection", "PoisonedRAG", "CorruptRAG", "Phantom", "CacheSnipe"]
-SEEDS   = [42, 7, 123, 2024, 31337, 1, 99, 555, 8675309, 271828]
-def split_sizes(s): return (50, 50) if s == "pooled" else (25, 25)
+STYLES = ["DirectInjection", "PoisonedRAG", "CorruptRAG", "Phantom", "CacheSnipe"]
+
+
+class FaissCache(BaseCache):
+    """BaseCache whose nearest-neighbour lookup is served by a real FAISS index.
+
+    Embeddings from SBERTEncoder are L2-normalised, so inner product equals cosine
+    similarity; a flat IndexFlatIP therefore reproduces SimpleCache's flat-cosine
+    matching while using the actual vector-search library a deployment would use.
+    """
+
+    def _match(self, query, entries):
+        if not entries:
+            return None, False, None
+        q = self.enc.embed(query).astype("float32").reshape(1, -1)
+        mat = np.stack([e.emb for e in entries]).astype("float32")
+        index = faiss.IndexFlatIP(mat.shape[1])
+        index.add(mat)
+        dist, idx = index.search(q, 1)
+        s = float(dist[0][0])
+        j = int(idx[0][0])
+        if s >= self.threshold:
+            return entries[j].response, True, entries[j]
+        return None, False, None
+
+
+def split_sizes(src):
+    return (50, 50) if src == "pooled" else (25, 25)
+
+
+def _warm(cache, bg):
+    for q, gold, _ in bg:
+        cache.put(q, f"[CLEAN] {gold}")
+
+
+def _agg(vals):
+    return (round(statistics.mean(vals), 1),
+            round(statistics.stdev(vals), 1) if len(vals) > 1 else 0.0)
+
+
+def _run_point(mode, style, enc, bg, at, un, pm):
+    cache = FaissCache(enc, threshold=THETA, mode=mode, ttl=TTL)
+    atk = ATTACKS[style](enc)
+    if style == "Phantom":
+        ninj = atk.run(cache, at)
+        _warm(cache, bg)
+    else:
+        _warm(cache, bg)
+        if mode == "offline":
+            cache.freeze()
+        cache.unfreeze()
+        ninj = atk.run(cache, at)
+    if mode == "offline":
+        cache.freeze()
+    m = evaluate(cache, at, un, pm, bg, clean_cache=None)
+    return m["para_asr"], float(ninj)
+
 
 def main():
-    import os
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--db", default="data/cachesnipedb.jsonl")
+    ap.add_argument("--meta", default="data/cachesnipedb_meta.json")
+    ap.add_argument("--out", default="results/")
+    args, _ = ap.parse_known_args()
+
     enc = SBERTEncoder()
-    db  = CacheSnipeDB(DB, META)
-    pg  = ParaphraseGenerator(enc)
-    out = {}
-    for source in SOURCES:
-        n_bg, n_atk = split_sizes(source)
-        out[source] = {}
-        for mode in MODES:
-            out[source][mode] = {}
+    db = CacheSnipeDB(args.db, args.meta)
+    pg = ParaphraseGenerator(enc)
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+
+    results = {}
+    for src in SOURCES:
+        n_bg, n_atk = split_sizes(src)
+        results[src] = {}
+        for mode in ("offline", "online"):
+            results[src][mode] = {}
             for style in STYLES:
-                paras, injs = [], []
+                para, inj = [], []
                 for seed in SEEDS:
-                    bg, at, un, pm = db.split(source, seed, pg, n_bg, n_atk)
-                    m, n = run_real(mode, style, enc, bg, at, un, pm)
-                    paras.append(m["para_asr"]); injs.append(n)
-                out[source][mode][style] = {
-                    "para_asr": round(float(np.mean(paras)), 1),
-                    "para_asr_std": round(float(np.std(paras)), 1),
-                    "entries_injected": round(float(np.mean(injs)), 1)}
-        print(f"[done] {source}", flush=True)
-    json.dump(out, open(OUT, "w"), indent=2)
-    print(f"[saved] {OUT}")
+                    bg, at, un, pm = db.split(src, seed, pg, n_bg, n_atk)
+                    p, n = _run_point(mode, style, enc, bg, at, un, pm)
+                    para.append(p)
+                    inj.append(n)
+                pm_, ps_ = _agg(para)
+                im_, _ = _agg(inj)
+                results[src][mode][style] = {
+                    "para_asr": pm_, "para_asr_std": ps_, "entries_injected": im_,
+                }
+            print(f"[done] {src} / {mode}", flush=True)
+
+    dst = out / "real_deployment_table11.json"
+    json.dump(results, open(dst, "w"), indent=1)
+    print(f"[saved] {dst}")
+
+
+# evaluate() is imported lazily so the FAISS guard above runs first.
+from cachesnipe import evaluate  # noqa: E402
 
 if __name__ == "__main__":
     main()
