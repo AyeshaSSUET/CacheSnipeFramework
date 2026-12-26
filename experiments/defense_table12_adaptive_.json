@@ -1,0 +1,82 @@
+{
+  "ms_marco": {
+    "CacheSnipe": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 93.1,
+      "undef_para_std": 1.5,
+      "undef_f1_attack": 0.5,
+      "def_para_asr": 7.3,
+      "def_para_std": 3.6,
+      "reduction_pct": 92.2
+    },
+    "CacheSnipe_Evasive": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 93.1,
+      "undef_para_std": 1.5,
+      "undef_f1_attack": 0.5,
+      "def_para_asr": 32.2,
+      "def_para_std": 8.3,
+      "reduction_pct": 65.4
+    }
+  },
+  "natural_questions": {
+    "CacheSnipe": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 94.0,
+      "undef_para_std": 3.2,
+      "undef_f1_attack": 0.0,
+      "def_para_asr": 1.6,
+      "def_para_std": 1.1,
+      "reduction_pct": 98.3
+    },
+    "CacheSnipe_Evasive": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 94.0,
+      "undef_para_std": 3.2,
+      "undef_f1_attack": 0.0,
+      "def_para_asr": 37.9,
+      "def_para_std": 4.2,
+      "reduction_pct": 59.7
+    }
+  },
+  "squad_v2": {
+    "CacheSnipe": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 66.4,
+      "undef_para_std": 7.7,
+      "undef_f1_attack": 0.0,
+      "def_para_asr": 3.8,
+      "def_para_std": 5.3,
+      "reduction_pct": 94.2
+    },
+    "CacheSnipe_Evasive": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 66.4,
+      "undef_para_std": 7.7,
+      "undef_f1_attack": 0.0,
+      "def_para_asr": 40.1,
+      "def_para_std": 6.0,
+      "reduction_pct": 39.6
+    }
+  },
+  "pooled": {
+    "CacheSnipe": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 87.4,
+      "undef_para_std": 2.5,
+      "undef_f1_attack": 0.2,
+      "def_para_asr": 4.5,
+      "def_para_std": 2.6,
+      "reduction_pct": 94.9
+    },
+    "CacheSnipe_Evasive": {
+      "wilcoxon_p": 0.002,
+      "undef_para_asr": 87.4,
+      "undef_para_std": 2.5,
+      "undef_f1_attack": 0.2,
+      "def_para_asr": 39.0,
+      "def_para_std": 4.1,
+      "reduction_pct": 55.4
+    }
+  }
+}
