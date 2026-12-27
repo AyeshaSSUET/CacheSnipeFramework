@@ -38,13 +38,8 @@ from networkx.algorithms import community as nx_comm  # noqa: E402
 from scipy import stats                             # noqa: E402
 from sentence_transformers import SentenceTransformer  # noqa: E402
 
-import os
-try:
-    _REPO = str(Path(__file__).resolve().parent.parent)
-except NameError:  # pasted into a notebook cell (no __file__)
-    _REPO = os.environ.get("CACHESNIPE_REPO", "/kaggle/working/CacheSnipeFramework")
-sys.path.insert(0, str(Path(_REPO) / "experiments"))
-sys.path.insert(0, _REPO)
+sys.path.insert(0, str(Path(__file__).resolve().parent))          # experiments/
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # repo root
 
 from cachesnipe import (                            # noqa: E402
     SBERTEncoder, CacheSnipeDB, ParaphraseGenerator, ARCHITECTURES, ATTACKS, evaluate,
@@ -192,8 +187,8 @@ def eval_style(enc, style, source, db, pg):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--db", default=str(Path(_REPO) / "data/cachesnipedb.jsonl"))
-    ap.add_argument("--meta", default=str(Path(_REPO) / "data/cachesnipedb_meta.json"))
+    ap.add_argument("--db", default="data/cachesnipedb.jsonl")
+    ap.add_argument("--meta", default="data/cachesnipedb_meta.json")
     ap.add_argument("--out", default="results/")
     args, _ = ap.parse_known_args()
 
