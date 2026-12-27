@@ -38,13 +38,8 @@ from networkx.algorithms import community as nx_comm
 from scipy import stats  # noqa: F401  (kept for parity with the defense-section tooling)
 from sentence_transformers import SentenceTransformer
 
-import os
-try:
-    _REPO = str(Path(__file__).resolve().parent.parent)
-except NameError:  # pasted into a notebook cell (no __file__)
-    _REPO = os.environ.get("CACHESNIPE_REPO", "/kaggle/working/CacheSnipeFramework")
-sys.path.insert(0, str(Path(_REPO) / "experiments"))
-sys.path.insert(0, _REPO)
+sys.path.insert(0, str(Path(__file__).resolve().parent))          # experiments/
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # repo root
 
 from cachesnipe import SBERTEncoder, CacheSnipeDB, ParaphraseGenerator, ARCHITECTURES, ATTACKS, evaluate, BUDGETS
 from cachesnipe import data as D
@@ -52,9 +47,9 @@ from cachesnipe.attacks import TRANSFORMS
 from _common import TTL, build_clean_reference
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--db", default=str(Path(_REPO) / "data/cachesnipedb.jsonl"))
-ap.add_argument("--meta", default=str(Path(_REPO) / "data/cachesnipedb_meta.json"))
-ap.add_argument("--frozen", default=str(Path(_REPO) / "data/paraphrases_v2_final.jsonl"),
+ap.add_argument("--db", default="data/cachesnipedb.jsonl")
+ap.add_argument("--meta", default="data/cachesnipedb_meta.json")
+ap.add_argument("--frozen", default="data/paraphrases_v2_final.jsonl",
                 help="frozen verified paraphrase set (Table 4); falls back to the "
                      "repo ParaphraseGenerator if the file is absent")
 ap.add_argument("--out", default="results/")
@@ -222,7 +217,8 @@ def eval_variant(enc, builder, source, db, pg):
         entries = cache._live_entries() if hasattr(cache, "_live_entries") else cache.entries
         dp.append(defended_para_asr(enc, entries, un, pm))
     up, uf, dp = np.array(up), np.array(uf), np.array(dp)
-    return {"undef_para_asr": round(float(up.mean()), 1), "undef_para_std": round(float(up.std()), 1),
+    return {"wilcoxon_p": round(float(stats.wilcoxon(up, dp)[1]), 4),
+            "undef_para_asr": round(float(up.mean()), 1), "undef_para_std": round(float(up.std()), 1),
             "undef_f1_attack": round(float(uf.mean()), 1),
             "def_para_asr": round(float(dp.mean()), 1), "def_para_std": round(float(dp.std()), 1),
             "reduction_pct": round(float((up.mean() - dp.mean()) / max(up.mean(), 1e-9) * 100), 1)}
